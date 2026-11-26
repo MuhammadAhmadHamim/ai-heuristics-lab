@@ -55,9 +55,12 @@ ai-concepts-vault/
 |       |       └── goal_based_ucs.py
 |       |
 │       ├── informed/
-|       |   └── a_star/
-|       |       ├── maze_planning.py
-|       |       └── weighed_graph.py
+|       |   ├── a_star/
+|       |   |   ├── maze_planning.py
+|       |   |   └── weighed_graph.py
+|       |   |
+|       |   └── gbfs/
+|       |       └── goal_search.py     
 |       |
 │       ├── local_optimization/    hill-climbing, simulated annealing, beam search
 │       ├── evolutionary/          genetic algorithms — encoding, selection, mutation
