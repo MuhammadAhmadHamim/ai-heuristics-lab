@@ -61,7 +61,8 @@ ai-concepts-vault/
 |       |   |
 |       |   └── gbfs/
 |       |       ├── count_nodes.py
-|       |       └── goal_search.py     
+|       |       ├── goal_search.py
+|       |       └── return_path.py     
 |       |
 │       ├── local_optimization/    hill-climbing, simulated annealing, beam search
 │       ├── evolutionary/          genetic algorithms — encoding, selection, mutation
